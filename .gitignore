@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+user_data/
+.env
+storage.json
+TinyStorage
+*.zip
+.venv/
+venv/
